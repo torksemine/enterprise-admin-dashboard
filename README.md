@@ -30,7 +30,7 @@ Modern admin control center showcasing full-stack delivery: secure authenticatio
 ## Architecture Diagram
 ```mermaid
 flowchart LR
-  Browser[React + Vite + Tailwind\n(Recharts, Zustand)] -->|JWT + HTTPS| API[Express API]
+  Browser[React + Vite + Tailwind + Recharts + Zustand] -->|JWT + HTTPS| API[Express API]
   API --> Auth[Auth Controller]
   API --> Users[User Controller]
   API --> Logs[Log Controller]
